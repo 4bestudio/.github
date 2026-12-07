@@ -49,7 +49,7 @@
   </tr>
 </table>
 
-<img src="assets/hosqilej-icon.png" width="28" align="left" style="margin-right:8px"> <b><a href="https://www.hosqilej.dk">Hos Qilej</a></b>, a barbershop in Roskilde. A one-page site with online booking, opening hours, a photo slideshow, a contact form and local SEO. Plain HTML, CSS and JS on Cloudflare.
+<img src="assets/hosqilej-icon.png" width="28" align="left" style="margin-right:8px"> <b><a href="https://www.hosqilej.dk">Hos Qilej</a></b>, a barbershop in Roskilde. A one-page site with online booking, opening hours, a photo slideshow, a contact form and local SEO. Plain HTML, CSS and JS on Cloudflare. <a href="https://github.com/4bestudio/hosqilej-showcase">Showcase →</a>
 
 ---
 
